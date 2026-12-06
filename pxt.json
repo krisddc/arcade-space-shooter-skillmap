@@ -1,0 +1,12 @@
+{
+  "name": "arcade-space-shooter-skillmap",
+  "description": "Single-tutorial MakeCode Arcade Space Shooter workshop",
+  "dependencies": {
+    "device": "*"
+  },
+  "files": [
+    "skillmap.md",
+    "tutorials/space-shooter.md",
+    "README.md"
+  ]
+}
