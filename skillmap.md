@@ -17,4 +17,4 @@
 * description: Ein durchgehendes Tutorial vom Weltraum-Hintergrund bis zu Punkten, Leben und Spielende.
 * type: tutorial
 * tags: Anfänger, Sprites, Steuerung, Kollisionen, Variablen, Space
-* url: https://arcade.makecode.com/#tutorial:github:YOUR-GITHUB-USERNAME/arcade-space-shooter-skillmap/tutorials/space-shooter
+* url: https://arcade.makecode.com/#tutorial:github:krisddc/arcade-space-shooter-skillmap/tutorials/space-shooter
